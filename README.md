@@ -91,4 +91,4 @@ For existing solutions, compare [Toolshed](https://github.com/acwilsondev/toolsh
 
 ## License
 
-Original code is available under the [MIT License](LICENSE). Django has its own license. The MIT license here does not replace dependency or third-party content licenses and grants no trademark rights.
+Original code is available under the Fork-and-Use License (permission required to modify). Django has its own license. The Fork-and-Use License (permission required to modify) here does not replace dependency or third-party content licenses and grants no trademark rights.
