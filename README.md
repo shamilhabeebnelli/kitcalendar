@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.svg" width="128" alt="kitcalendar logo"></p>
+
 # KitCalendar
 
 A small, local-first Django equipment reservation board for one school, club or team. Members request a camera, projector or other shared item. An administrator approves the request, records checkout, and records its return with condition notes.
